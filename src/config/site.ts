@@ -359,7 +359,7 @@ export const PAGE_COPY = {
       {
         question: "Q8. Where is your Mississauga office located?",
         answer:
-          "Our Mississauga office is located at 30 Topflight Drive, Suite 101, Mississauga, Ontario L5S 0A8. Appointments must be scheduled in advance.",
+          "Our Mississauga office is located at 1065 Canadian Place, Mississauga. Appointments must be scheduled in advance.",
       },
       {
         question: "Q9. How do I book an appointment?",
@@ -387,13 +387,13 @@ export const PAGE_COPY = {
     cta: "Book Now - $50",
     microcopy:
       "Select an available appointment and follow the booking instructions.",
-    locationReminder: "30 Topflight Drive, Suite 101, Mississauga, ON L5S 0A8",
+    locationReminder: "1065 Canadian Place, Mississauga",
   },
   section12Footer: {
     companyLabel: "Walshken Immigration Services",
     footerCopy:
       "Canadian immigration guidance with a focus on professional service, personalized attention, and clear communication.",
-    address: "30 Topflight Drive, Suite 101, Mississauga, ON L5S 0A8",
+    address: "1065 Canadian Place, Mississauga",
     email: "info@walshkenimmigration.com",
     websiteLabel: "walshkenimmigration.com",
     disclaimer:
