@@ -23,17 +23,30 @@ export const SITE_CONFIG = {
       process.env.NEXT_PUBLIC_RCIC_FOOTER_SUMMARY ||
       "Harmandeep Kaur (CICC Licence No. R709138)",
   },
-  location: {
-    label: "Walshken Immigration Services",
-    street: "30 Topflight Drive, Suite 101",
-    cityProvincePostal: "Mississauga, ON L5S 0A8",
-    country: "Canada",
-    fullAddress: "30 Topflight Drive, Suite 101, Mississauga, ON L5S 0A8",
-    googleMapsDirectionsUrl:
-      "https://www.google.com/maps/dir/?api=1&destination=30+Topflight+Drive+Suite+101+Mississauga+ON+L5S+0A8+Canada",
-    googleMapsEmbedUrl:
-      "https://www.google.com/maps?q=30+Topflight+Drive,+Suite+101,+Mississauga,+ON+L5S+0A8,+Canada&output=embed",
-  },
+  // location: {
+  //   label: "Walshken Immigration Services",
+  //   street: "30 Topflight Drive, Suite 101",
+  //   cityProvincePostal: "Mississauga, ON L5S 0A8",
+  //   country: "Canada",
+  //   fullAddress: "30 Topflight Drive, Suite 101, Mississauga, ON L5S 0A8",
+  //   googleMapsDirectionsUrl:
+  //     "https://www.google.com/maps/dir/?api=1&destination=30+Topflight+Drive+Suite+101+Mississauga+ON+L5S+0A8+Canada",
+  //   googleMapsEmbedUrl:
+  //     "https://www.google.com/maps?q=30+Topflight+Drive,+Suite+101,+Mississauga,+ON+L5S+0A8,+Canada&output=embed",
+  // },
+  
+location: {
+  label: "Walshken Immigration Services",
+  street: "1065 Canadian Place",
+  cityProvincePostal: "Mississauga, ON",
+  country: "Canada",
+  fullAddress: "1065 Canadian Place, Mississauga, ON, Canada",
+  googleMapsDirectionsUrl:
+    "https://www.google.com/maps/dir/?api=1&destination=1065+Canadian+Place+Mississauga+ON+Canada",
+  googleMapsEmbedUrl:
+    "https://www.google.com/maps?q=1065+Canadian+Place,+Mississauga,+ON,+Canada&output=embed",
+},
+
   colors: {
     walshkenRed: "#D40000",
     primaryBlack: "#000000",
