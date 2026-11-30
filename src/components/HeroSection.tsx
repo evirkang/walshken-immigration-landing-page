@@ -183,9 +183,7 @@ export default function HeroSection({
                     Professional RCIC Consultation
                   </h2>
                   <p className="mt-2 text-sm leading-relaxed text-neutral-300">
-                    30 Topflight Drive, Suite 101
-                    <br />
-                    Mississauga, ON L5S 0A8
+                    1065 Canadian Place, Mississauga
                   </p>
                 </div>
 
